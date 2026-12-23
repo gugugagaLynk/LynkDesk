@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "version": "1.0.1473",
+  "versionCode": 4573,
+  "tag": "v1.0.1473",
+  "name": "LynkDesk 4573 / 1.0.1473-system",
+  "notes": "1. 记录加油改为直接填写加油金额，按 92#/95#/98# 所选标号对应的今日油价自动换算升数；升数支持手动修改并可一键恢复自动换算，补录旧日期时可手动修改单价。",
+  "publishedAt": "2026-12-23T05:37:55Z",
+  "apk": {
+    "name": "LynkDesk-1.0.1473-exp-system-4573.apk",
+    "url": "https://github.com/gugugagaLynk/LynkDesk/releases/download/v1.0.1473/LynkDesk-1.0.1473-exp-system-4573.apk",
+    "size": 4761596,
+    "sha256": "31cfe20cf2bca8249cd12727b7ec9db488ad7ff05b87ab9468ab394dab3c8ddc",
+    "package": "com.lynkdesk"
+  }
+}
